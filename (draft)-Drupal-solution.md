@@ -1,0 +1,23 @@
+Χρήση Drupal v7 με webforms plugin (το webforms plugin για το drupal v8 ετοιμάζεται ακόμα)
+
+https://www.drupal.org/project/webform
+https://www.drupal.org/node/1526208
+
+###ΥΠΟΣΤΗΡΙΖΕΙ:
+* Μπορούμε να ορίσουμε τα δικαιώματα στον υπάλληλο/form editor όπως θέλουμε (πχ create new form ή μόνο επεξεργασία της φόρμας που έχει δημιουργήσει ο form admin(Ηλεκτρ. Διακυβ. )
+* Loop questions/answers (πχ. πόσα παιδιά και τα ονόματα τους) Το 7 υποστηρίζει το buggy Webform Multiple plugin https://ftp.drupal.org/files/projects/wfm-7.x-1.x-dev.tar.gz (Στο 7 είναι buggy στο 8 υποστηρίζεται)
+* CAS authentication ja-sig (έχει ήδη CAS module) ?
+* Πολλαπλες επιλογες (RadioButtons,DropDown,...) με copy/paste (ένα ζευγάρι key|value ανα σειρά) 
+* Custom name στα link για κάθε έρευνα (πχ αντι για forms.minedu.gov.gr/node/1212 --> forms.minedu.gov.gr/ereyna_gia_ergastiria2016
+
+####ΝΑ ΔΙΕΡΕΥΝΗΘΕΙ : 
+* Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP..
+* Δυνατότητες εξαγωγής αποτελεσμάτων
+* Τρόπος αποθήκευσης στην βάση (αν αρκεί για μεγάλο όγκο)
+* Να τρέξει το σενάριο ΑIΤΗΜΑ-CREATE EMPTY AND ASSIGN TO SPECIFIC USER - PUBLISH
+* Δυναμικό γέμισμα combo-box (χαμηλή προτεραιότητα)
+
+####NOTES:
+* How to assign “Edit” permission per Webform? [closed]
+ (http://drupal.stackexchange.com/questions/108565/how-to-assign-edit-permission-per-webform#108570)
+It actually can be done by "Enable per content node access control settings", which is under "Structure > Content types > Edit Webform > Access Control".
