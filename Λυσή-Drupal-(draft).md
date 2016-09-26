@@ -11,7 +11,7 @@ https://www.drupal.org/node/1526208
 * Custom name στα link για κάθε έρευνα (πχ αντι για forms.minedu.gov.gr/node/1212 --> forms.minedu.gov.gr/ereyna_gia_ergastiria2016
 
 ####ΝΑ ΔΙΕΡΕΥΝΗΘΕΙ : 
-* Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP (???) Υποστιρίζει ρεστριψτ ανα ρόλο -Να εξετάσουμε εαν επιτρέπει μαζική αποστολή κωδικού...
+* Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP (???) Υποστιρίζει ρεστριψτ ανα ρόλο -Να εξετάσουμε εαν επιτρέπει μαζική αποστολή κωδικού... (Επέκταση που υποστιρίζει ΜΟΝΟ δημιουργία invitation passwords-πρέπει  να προσθέσω και μαζικά εμαιλ : https://www.drupal.org/project/webform_invitation)
 * Δυνατότητες εξαγωγής αποτελεσμάτων
 * Τρόπος αποθήκευσης στην βάση σε σχέση με το limesurvey(αν αρκεί για μεγάλο όγκο)
 * Δυναμικό γέμισμα combo-box (χαμηλή προτεραιότητα)
