@@ -3,7 +3,7 @@
 https://www.drupal.org/project/webform
 https://www.drupal.org/node/1526208
 
-###ΥΠΟΣΤΗΡΙΖΕΙ:
+###ΥΠΟΣΤΗΡΙΖΕΙ (ήδη):
 * Μπορούμε να ορίσουμε τα δικαιώματα στον υπάλληλο/form editor όπως θέλουμε (πχ create new form ή μόνο επεξεργασία της φόρμας που έχει δημιουργήσει ο form admin(Ηλεκτρ. Διακυβ. )
 * Loop questions/answers (πχ. πόσα παιδιά και τα ονόματα τους) Το 7 υποστηρίζει το buggy Webform Multiple plugin https://ftp.drupal.org/files/projects/wfm-7.x-1.x-dev.tar.gz (Στο 7 είναι buggy στο 8 υποστηρίζεται)
 * CAS authentication ja-sig (έχει ήδη CAS module) ?
@@ -13,9 +13,9 @@ https://www.drupal.org/node/1526208
 ####ΝΑ ΔΙΕΡΕΥΝΗΘΕΙ : 
 * Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP..
 * Δυνατότητες εξαγωγής αποτελεσμάτων
-* Τρόπος αποθήκευσης στην βάση (αν αρκεί για μεγάλο όγκο)
-* Να τρέξει το σενάριο ΑIΤΗΜΑ-CREATE EMPTY AND ASSIGN TO SPECIFIC USER - PUBLISH
+* Τρόπος αποθήκευσης στην βάση σε σχέση με το limesurvey(αν αρκεί για μεγάλο όγκο)
 * Δυναμικό γέμισμα combo-box (χαμηλή προτεραιότητα)
+
 
 ####NOTES:
 * How to assign “Edit” permission per Webform? [closed]
