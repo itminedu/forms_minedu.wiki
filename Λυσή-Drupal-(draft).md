@@ -5,7 +5,7 @@ https://www.drupal.org/node/1526208
 
 ###1. ΥΠΟΣΤΗΡΙΖΕΙ (ήδη):
 * 1.1.  Μπορούμε να ορίσουμε τα δικαιώματα στον υπάλληλο/form editor όπως θέλουμε (πχ create new form ή μόνο επεξεργασία της φόρμας που έχει δημιουργήσει ο form admin(Ηλεκτρ. Διακυβ. )
-* 1.2.  Loop questions/answers (πχ. πόσα παιδιά και τα ονόματα τους) Το 7 υποστηρίζει το buggy Webform Multiple plugin https://ftp.drupal.org/files/projects/wfm-7.x-1.x-dev.tar.gz (Στο 7 είναι buggy στο 8 υποστηρίζεται)
+* 1.2.  Loop questions/answers (πχ. πόσα παιδιά και τα ονόματα τους) Το 7 υποστηρίζει το buggy Webform Multiple plugin https://ftp.drupal.org/files/projects/wfm-7.x-1.x-dev.tar.gz (Στο 7 είναι buggy στο 8 υποστηρίζεται). ΠΡΟΣΟΧΗ: στο excel export δεν δείχνει τις πολλαπλές απαντήσεις. Δείχνει ΜΟΝΟ την πρώτη!!!
 * 1.3.  CAS authentication ja-sig (έχει ήδη CAS module) ?
 * 1.4.  Πολλαπλες επιλογες (RadioButtons,DropDown,...) με copy/paste (ένα ζευγάρι key|value ανα σειρά) 
 * 1.5.  Custom name στα link για κάθε έρευνα (πχ αντι για forms.minedu.gov.gr/node/1212 --> forms.minedu.gov.gr/ereyna_gia_ergastiria2016
