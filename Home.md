@@ -3,6 +3,7 @@
 - [Πινακας δυνατοτήτων εφαρμογης σε θέματα περιορισμού συμμετεχόντων/αποδεκτών και tracking](restricting-participants-options-table)
 - [Οδηγιές για την επεκταση Webform Participants](forms-v.10-webform-participant-module-οδηγίες)
 - [Βασικές επεκτάσεις Drupal που απαιτεί η εφαρμογή]((draft)-drupal-7-modules-used-required)
+- [egxeiridio_formwnV1.pdf](/uploads/b314cd71f651d52e97f51fac0b623b8b/egxeiridio_formwnV1.pdf) (εγχειρίδιο για Εισηγητή και Διαχειριστή)
 
 # Χρήστες
 * Υπηρεσία που θέλει να συλλέξει στοιχεία
